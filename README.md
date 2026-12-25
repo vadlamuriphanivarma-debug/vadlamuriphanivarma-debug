@@ -9,13 +9,28 @@
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=vadlamuriphanivarma-debug&amp;style=for-the-badge&amp;color=343763">
 </p>
 
-## 👨‍💻 About me
+## 👨‍💻 About Me
 
-I'm studying **Artificial Intelligence Engineering at Amrita Vishwa Vidyapeetham, Bengaluru**. In my research, I explore how much we can compress an image while preserving the details that matter.
+I'm pursuing a **B.Tech in Artificial Intelligence Engineering** at **Amrita Vishwa Vidyapeetham, Bengaluru**. I enjoy moving between software development and research. Sometimes that means building a tool that turns an idea into a slide deck. Other times it means studying how much detail an image loses when we compress it.
 
-My current interests include **image compression**, **generative AI** and **text similarity**. I also work on simulations that bring maps and emergency response planning together.
+- 🔬 **Research** — I coauthored an *IEEE Access* survey on SVD-based image compression, exploring the trade-offs between image quality, file size and computing time.
+- 💻 **Development** — I build applications with Python and Java, work with C, and use JavaScript, HTML and CSS for web interfaces.
+- 🤖 **Interests** — I'm exploring machine learning and AI agents, especially how an agent can break a task into steps, use tools and check its results.
+- 🏗️ **Leadership** — I serve on the executive team of my campus CodeChef club, where I connect with fellow students through competitive programming and problem-solving.
+- 🎯 **Goal** — I want to build software people find useful, test it with real users and improve it based on what I learn.
 
-## 📚 Research & publication
+## 🚀 Featured Projects
+
+### [SlideForge AI](https://github.com/vadlamuriphanivarma-debug/SlideForge-AI) · Java
+Enter a topic and choose a theme to generate a downloadable PowerPoint deck. SlideForge uses OpenAI to draft the content and Apache POI to build the slides.
+
+### [MediNexus AI](https://github.com/vadlamuriphanivarma-debug/MediNexus-AI) · Python
+Our team built a city-to-hospital emergency response simulation. A React dashboard maps Bengaluru hospitals using Leaflet and OpenStreetMap.
+
+### [Plagiarism Detector](https://github.com/vadlamuriphanivarma-debug/Plagiarism_Detector) · Python
+Our Flask app compares documents for text similarity. Upload a mix of PDF, Word and plain text files to check for overlap.
+
+## 📚 Research & Publication
 
 ### [SVD-Based Image Compression: A Comprehensive Survey of Methods, Metrics, Optimization Strategies, and Emerging Trends](https://doi.org/10.1109/ACCESS.2026.3694419)
 
@@ -30,46 +45,46 @@ Our survey examines how image compression methods based on singular value decomp
 
 [DOI 10.1109/ACCESS.2026.3694419](https://doi.org/10.1109/ACCESS.2026.3694419)
 
-## 🚀 Featured projects
-
-### [SlideForge AI](https://github.com/vadlamuriphanivarma-debug/SlideForge-AI) · Java
-Enter a topic and choose a theme to generate a downloadable PowerPoint deck. SlideForge uses OpenAI to draft the content and Apache POI to build the slides.
-
-### [MediNexus AI](https://github.com/vadlamuriphanivarma-debug/MediNexus-AI) · Python
-Our team built a city-to-hospital emergency response simulation. A React dashboard maps Bengaluru hospitals using Leaflet and OpenStreetMap.
-
-### [Plagiarism Detector](https://github.com/vadlamuriphanivarma-debug/Plagiarism_Detector) · Python
-Our Flask app compares documents for text similarity. Upload a mix of PDF, Word and plain text files to check for overlap.
-
-## 🛠️ Tech stack
+## 🛠️ Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-E87521?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-326DA0?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-986800?style=for-the-badge)
+![C](https://img.shields.io/badge/C-415982?style=for-the-badge)
+![HTML](https://img.shields.io/badge/HTML-c64b23?style=for-the-badge)
+![CSS](https://img.shields.io/badge/CSS-245cb5?style=for-the-badge)
+
 ![Flask](https://img.shields.io/badge/Flask-23283D?style=for-the-badge&logo=flask)
 ![React](https://img.shields.io/badge/React-16253D?style=for-the-badge&logo=react)
 ![Leaflet](https://img.shields.io/badge/Leaflet-237664?style=for-the-badge&logo=leaflet&logoColor=white)
 
 ## 🎓 Education
 
-| Degree | Institution | Status |
+| Qualification | Institution | Performance / Status |
 | --- | --- | --- |
-| B.Tech — Artificial Intelligence Engineering | Amrita Vishwa Vidyapeetham, Bengaluru | In progress |
+| B.Tech — Artificial Intelligence Engineering | Amrita Vishwa Vidyapeetham, Bengaluru | **CGPA 8.47** |
+| Class XII | Tirumala Educational Institutes &#124; IIT & Medical Academy | **96.0%** |
+| Class X | Sri Mahathi E.M School — Andhra Pradesh State Board | **90%** |
 
-## 📊 GitHub analytics
+## 📊 GitHub Analytics
 
 <p align="center">
-<img width="55%" src="assets/stats.svg" alt="GitHub activity summary">
-<img width="42%" src="assets/languages.svg" alt="Languages across my repositories">
+<img width="47%" src="assets/stats.svg" alt="GitHub activity summary">
+<img width="35.7%" src="assets/languages.svg" alt="Languages across my repositories">
 <br>
-<img width="65%" src="https://streak-stats.demolab.com?user=vadlamuriphanivarma-debug&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak">
+<img width="59%" src="https://streak-stats.demolab.com?user=vadlamuriphanivarma-debug&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak">
 </p>
 
-### 🐍 Contribution history
+## 🌐 Let's Connect
 
-<img width="100%" src="assets/snake.svg" alt="Snake moving through my GitHub contribution calendar">
+Working on an AI agent, comparing image compression methods or looking for a teammate for a coding challenge? I'd love to hear what you're building.
 
-## 🌐 Let's connect
+<p align="center">
+<a href="https://www.linkedin.com/in/vadlamuri-sai-phanindra-varma-60b1bb3a4"><img alt="LinkedIn · Let's connect" src="https://img.shields.io/badge/LinkedIn-Let%27s_Connect-0969da?style=for-the-badge"></a>
+<a href="mailto:vadlamuri.phanivarma@gmail.com"><img alt="Email · Say hello" src="https://img.shields.io/badge/Email-Say_Hello-d74432?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://github.com/vadlamuriphanivarma-debug?tab=repositories"><img alt="GitHub · Explore" src="https://img.shields.io/badge/GitHub-Explore-6555ce?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
-Tried one of my projects? [Send me feedback](mailto:vadlamuri.phanivarma@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/vadlamuri-sai-phanindra-varma-60b1bb3a4).
+<p align="center"><em>My favorite part of a project is seeing someone else use it. 🚀</em></p>
 
 <img width="100%" src="assets/footer.svg" alt="Thanks for visiting!">
